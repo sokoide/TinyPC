@@ -1,5 +1,9 @@
 # TinyPC本編の検証記録（2026-10-22）
 
+## 2026-10-28：教材改善に伴う再確認
+
+macOS上の既存ツールで `make all verify` を実行し、30/30 PASSを確認した。追加した学習手順の `peek 7dfe`・`peek 7dff`・`ivt 10` を `make run S=ch07` で実行し、55・AAおよびINT 10hのベクタ表示を確認した。ゲストのq後はGNU timeoutがQEMUを終了した。GUI目視・実機・Linuxでの再実行は今回も行っていない。
+
 ## 結果
 
 `impl/` で `make clean all verify` を実行し、終了コード0、**30/30 PASS**を確認した。全8イメージを生成物なしから再ビルドした。すべての本編ソースに `cpu 8086` と `bits 16` を指定している。
